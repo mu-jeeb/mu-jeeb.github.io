@@ -72,23 +72,6 @@ p { margin: 0 0 1em; }
   letter-spacing: -0.006em;
 }
 
-.figure { margin: 3.25rem 0 0; }
-.figure svg { display: block; width: 100%; height: auto; }
-.figure .ground { stroke: var(--rule); stroke-width: 1; }
-.figure .body { fill: none; stroke: var(--ink); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; }
-.figure .chamber { fill: none; stroke: var(--paper); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
-.figure .tick { stroke: var(--paper); stroke-width: 2.2; }
-.figure .object { fill: var(--accent); }
-.figure figcaption {
-  display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem 2rem;
-  margin-top: 0.9rem; color: var(--pencil); font-size: 0.9375rem; font-style: italic; line-height: 1.45;
-}
-.replay {
-  flex: none; padding: 0; border: 0; background: none; cursor: pointer;
-  font: inherit; font-style: normal; color: var(--accent);
-  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em;
-}
-.replay:hover { text-decoration-thickness: 2px; }
 
 /* Sections: heading in a CV-style margin, content in a measured column */
 .section {
@@ -154,7 +137,6 @@ p { margin: 0 0 1em; }
   .section > h2 { margin-bottom: 1.25rem; }
   .project { grid-template-columns: 1fr; gap: 1rem; }
   .plate { max-width: 26rem; }
-  .figure figcaption { flex-direction: column; }
   .skills { grid-template-columns: 1fr; gap: 0; }
   .skills dd { margin-bottom: 0.9rem; }
   .foot { padding-top: 5.5rem; }

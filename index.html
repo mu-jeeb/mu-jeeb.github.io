@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="wrap">
@@ -33,21 +33,6 @@
       <h1 id="name">Mohammed Mujeeb</h1>
       <p class="role">PhD student in soft robotics<!-- EDIT: add your university, e.g. " at the University of X" --></p>
       <p class="lead">I build soft robots that crawl and grasp with one continuous body, and use geometric mechanics to understand why compliance makes that possible.</p>
-
-      <figure class="figure">
-        <svg id="hero-art" viewBox="0 0 960 150" role="img" aria-labelledby="hero-cap">
-          <line class="ground" x1="0" y1="134" x2="960" y2="134"/>
-          <circle class="object" cx="560" cy="116" r="18"/>
-          <path class="body" d=""/>
-          <path class="chamber" d=""/>
-          <path class="tick" d=""/>
-          <path class="tick" d=""/>
-        </svg>
-        <figcaption>
-          <span id="hero-cap">Schematic. A three-module soft body inches forward, then wraps around an object and lifts it.</span>
-          <button class="replay" id="replay" type="button">Replay</button>
-        </figcaption>
-      </figure>
     </section>
 
     <section class="section" id="research" aria-labelledby="h-research">
@@ -62,8 +47,8 @@
       <h2 id="h-projects">Projects</h2>
       <div class="col wide projects">
         <!-- To show a photo or video instead of a drawing, replace the <svg> inside .plate with
-             <img src="assets/your-image.jpg" alt="..."> or
-             <video src="assets/your-clip.mp4" autoplay muted loop playsinline></video> -->
+             <img src="your-image.jpg" alt="..."> or
+             <video src="your-clip.mp4" autoplay muted loop playsinline></video> -->
 
         <article class="project">
           <div class="plate" aria-hidden="true"><svg viewBox="0 0 320 240">
@@ -277,6 +262,5 @@
 
   <footer class="foot">Last updated November 2026</footer>
 </div>
-<script src="assets/hero.js"></script>
 </body>
 </html>
